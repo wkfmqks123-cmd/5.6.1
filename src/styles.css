@@ -1,0 +1,26 @@
+
+
+/* Light theme for form controls */
+input, textarea, select {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: 1px solid #ccc !important;
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #66afe9 !important;
+  box-shadow: 0 0 4px rgba(102, 175, 233, .6);
+}
+
+
+body {
+  background-color: #f5f6fa !important;
+  color: #000;
+}
+.card {
+  background-color: #fff !important;
+  color: #000 !important;
+}
